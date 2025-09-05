@@ -1,0 +1,11 @@
+package ClassroomPrograms.string.concepts;
+
+public class Countwords {
+
+    public static void main(String[] args) {
+        String str="Java is fun";
+     String words[]=   str.trim().split("\\s+");
+        System.out.println("Number of words in the given String is : " +words.length);
+    }
+}
+
