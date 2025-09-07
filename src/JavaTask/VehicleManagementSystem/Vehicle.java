@@ -1,4 +1,4 @@
-package JavaTask.learnabstraction;
+package JavaTask.VehicleManagementSystem;
 
 public interface Vehicle {
 

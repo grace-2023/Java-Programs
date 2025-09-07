@@ -1,4 +1,4 @@
-package JavaTask.learnabstraction;
+package JavaTask.VehicleManagementSystem;
 
  abstract class AbstractVehicle {
 
@@ -10,7 +10,7 @@ package JavaTask.learnabstraction;
      public String getInfo(String combineBrandYear)
      {
          combineBrandYear=brand.concat(brand + " " +year);
-         System.out.println("Display the combined brand and year " +combineBrandYear);
+         System.out.println("Display the combined brand and year : " +combineBrandYear);
          return combineBrandYear;
      }
 
